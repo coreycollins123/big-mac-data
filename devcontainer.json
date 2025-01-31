@@ -1,0 +1,16 @@
+{
+  "name": "R Dev Environment",
+  "build": {
+     "dockerfile": "Dockerfile"
+  },
+  "customizations": {
+     "vscode": {
+        "extensions": [
+           "reditorsupport.r"
+        ]
+     }
+  }
+    
+  }
+ 
+ 
